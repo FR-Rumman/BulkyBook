@@ -1,0 +1,19 @@
+.vs/
+**/bin/
+**/obj/
+*.user
+*.suo
+
+# Environment-specific configuration
+**/appsettings.Development.json
+**/appsettings.Production.json
+**/appsettings.*.local.json
+
+# Local secrets and certificates
+.env
+.env.*
+*.pfx
+*.p12
+*.pem
+*.key
+secrets.json
